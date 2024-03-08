@@ -8,9 +8,8 @@ This project was part of Artificial Intelligence course of the University of Pir
 
 ## Robby in action
 
-![](https://player.vimeo.com/video/767466749?autoplay=1&color&autopause=0&loop=1&muted=1&title=0&portrait=0&byline=0#t=)
+![Robby Dancing](.Robby.gif)
 
-<a href="https://player.vimeo.com/video/767466749?autoplay=1&color&autopause=0&loop=1&muted=0&title=0&portrait=0&byline=0#t=" target="_blank"><img src="./Robby.png" alt="Robby the Robot Video"></a>
-
+<video src="./Robby.mov"></video>
 
 You can read more about it in the docs(ArduinoEN and ArduinoGR).
