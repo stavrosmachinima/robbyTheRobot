@@ -10,9 +10,6 @@ This project was part of Artificial Intelligence course of the University of Pir
 
 ![](https://player.vimeo.com/video/767466749?autoplay=1&color&autopause=0&loop=1&muted=1&title=0&portrait=0&byline=0#t=)
 
-[![Robby The Robot Video](./Robby.png)](https://player.vimeo.com/video/767466749)
+[![Robby The Robot Video](./Robby.png)](https://player.vimeo.com/video/767466749){:target="_blank"})
 
-More videos included at last page of docs (arduinoEN.pdf/arduinoGR.pdf).
-
-You can read more about it in the docs.
-(English and Greek version included at ArduinoEN and ArduinoGR respectively)
+You can read more about it in the docs(ArduinoEN and ArduinoGR).
