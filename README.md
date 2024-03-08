@@ -8,8 +8,8 @@ This project was part of Artificial Intelligence course of the University of Pir
 
 ## Robby in action
 
-![Robby Dancing](.Robby.gif)
+![Robby Dancing](./Robby.gif)
 
-<video src="./Robby.mov"></video>
+<video src="https://github.com/stavrosmachinima/robbyTheRobot/blob/main/Robby.mov"></video>
 
 You can read more about it in the docs(ArduinoEN and ArduinoGR).
