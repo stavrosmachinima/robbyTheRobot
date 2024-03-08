@@ -8,9 +8,7 @@ This project was part of Artificial Intelligence course of the University of Pir
 
 ## Robby in action
 
-<video controls>
-  <source src="https://player.vimeo.com/video/767466749?autoplay=1&color&autopause=0&loop=1&muted=1&title=0&portrait=0&byline=0#t=" type="video/mp4">
-</video>
+![](https://player.vimeo.com/video/767466749?autoplay=1&color&autopause=0&loop=1&muted=1&title=0&portrait=0&byline=0#t=)
 
 Press play to see the video
 
